@@ -1,0 +1,9 @@
+import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
+import 'package:intl/intl.dart';
+import 'package:permission_handler/permission_handler.dart';
+import 'package:test/utils/app_colors.dart';
+part 'app_assets.dart';
+part 'app_sizes.dart';
+part 'required_function.dart';
+part 'font_styles.dart';
